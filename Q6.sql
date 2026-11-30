@@ -1,16 +1,21 @@
-create database company_db;
-use company_db;
+USE store_db;
 
-create table employees(
-emplployee_id int,
-employee_name varchar(100),
-designation varchar(50),
-department varchar(50),
-salary double);
+CREATE TABLE products (
+    product_id INT PRIMARY KEY,
+    product_name VARCHAR(100),
+    category VARCHAR(50),
+    price DOUBLE,
+    stock_quantity INT
+);
 
-insert into employees values(1,"abhi","hi","cds",79000.0);
+INSERT INTO products
+VALUES (201, 'Laptop', 'Electronics', 55000, 10);
 
-select * from employees
-where salary>30000;
 
-delete from employees where employee_id=105;
+SELECT *
+FROM products
+WHERE price > 1000;
+
+UPDATE products
+SET stock_quantity = 20
+WHERE product_id = 201;
