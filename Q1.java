@@ -1,49 +1,16 @@
-package set2;
-class Employee {
-    private int employeeId;
-    private String employeeName;
-    private double salary;
-
-    Employee(int employeeId, String employeeName, double salary) {
-        this.employeeId = employeeId;
-        this.employeeName = employeeName;
-        this.salary = salary;
-    }
-
-    public int getEmployeeId() {
-        return employeeId;
-    }
-
-    public void setEmployeeId(int employeeId) {
-        this.employeeId = employeeId;
-    }
-
-    public String getEmployeeName() {
-        return employeeName;
-    }
-
-    public void setEmployeeName(String employeeName) {
-        this.employeeName = employeeName;
-    }
-
-    public double getSalary() {
-        return salary;
-    }
-
-    public void setSalary(double salary) {
-        this.salary = salary;
-    }
-
-    public void displayDetails() {
-        System.out.println("Employee ID: " + employeeId);
-        System.out.println("Employee Name: " + employeeName);
-        System.out.println("Salary: " + salary);
-    }
-}
+import java.util.Scanner;
 
 public class Q1 {
     public static void main(String[] args) {
-        Employee e = new Employee(101, "Abhi", 30000);
-        e.displayDetails();
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter a number:");
+        int n = sc.nextInt();
+
+        if (n % 5 == 0 && n % 11 == 0) {
+            System.out.println("Divisible by both 5 and 11");
+        } else {
+            System.out.println("Not divisible by both 5 and 11");
+        }
     }
 }
